@@ -12,5 +12,5 @@
   <img src="https://leetcard.jacoblin.cool/shrinidhi_s_koundinya?theme=light&font=Oswald&ext=heatmap" alt="Leetcode Stats" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=k0und1nya&" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=K0UND1NYA&theme=system&hide_border=false&timezone=Asia%2FKolkata" alt="GitHub Streak" />
 </p>
