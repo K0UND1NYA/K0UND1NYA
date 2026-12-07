@@ -7,10 +7,10 @@
   <rect x="0.5" y="0.5" width="449" height="209" class="card" />
   <text x="25" y="34" class="title">Top Languages (All Repositories)</text>
   <clipPath id="bar-clip"><rect x="25" y="55" width="400" height="10" rx="5" /></clipPath>
-  <g clip-path="url(#bar-clip)"><rect x="25.00" y="55" width="207.01" height="10" fill="#3178c6" /><rect x="232.01" y="55" width="53.69" height="10" fill="#f1e05a" /><rect x="285.70" y="55" width="38.08" height="10" fill="#3572A5" /><rect x="323.78" y="55" width="27.45" height="10" fill="#b07219" /><rect x="351.23" y="55" width="26.37" height="10" fill="#e34c26" /><rect x="377.59" y="55" width="24.74" height="10" fill="#563d7c" /><rect x="402.33" y="55" width="14.69" height="10" fill="#00ADD8" /><rect x="417.02" y="55" width="7.98" height="10" fill="#41b883" /></g>
+  <g clip-path="url(#bar-clip)"><rect x="25.00" y="55" width="206.99" height="10" fill="#3178c6" /><rect x="231.99" y="55" width="53.69" height="10" fill="#f1e05a" /><rect x="285.67" y="55" width="38.07" height="10" fill="#3572A5" /><rect x="323.75" y="55" width="27.45" height="10" fill="#b07219" /><rect x="351.19" y="55" width="26.36" height="10" fill="#e34c26" /><rect x="377.56" y="55" width="24.73" height="10" fill="#563d7c" /><rect x="402.29" y="55" width="14.73" height="10" fill="#00ADD8" /><rect x="417.02" y="55" width="7.98" height="10" fill="#41b883" /></g>
   
     <circle cx="30" cy="88" r="5" fill="#3178c6" />
-    <text x="41" y="92" class="lang">JavaScript (51.8%)</text>
+    <text x="41" y="92" class="lang">JavaScript (51.7%)</text>
     
     <circle cx="235" cy="88" r="5" fill="#f1e05a" />
     <text x="246" y="92" class="lang">PHP (13.4%)</text>
