@@ -7,7 +7,7 @@
   <rect x="0.5" y="0.5" width="449" height="209" class="card" />
   <text x="25" y="34" class="title">Top Languages (All Repositories)</text>
   <clipPath id="bar-clip"><rect x="25" y="55" width="400" height="10" rx="5" /></clipPath>
-  <g clip-path="url(#bar-clip)"><rect x="25.00" y="55" width="200.15" height="10" fill="#3178c6" /><rect x="225.15" y="55" width="52.31" height="10" fill="#f1e05a" /><rect x="277.46" y="55" width="42.96" height="10" fill="#3572A5" /><rect x="320.42" y="55" width="31.57" height="10" fill="#b07219" /><rect x="351.99" y="55" width="26.53" height="10" fill="#e34c26" /><rect x="378.52" y="55" width="24.40" height="10" fill="#563d7c" /><rect x="402.92" y="55" width="14.37" height="10" fill="#00ADD8" /><rect x="417.28" y="55" width="7.72" height="10" fill="#41b883" /></g>
+  <g clip-path="url(#bar-clip)"><rect x="25.00" y="55" width="199.83" height="10" fill="#3178c6" /><rect x="224.83" y="55" width="52.50" height="10" fill="#f1e05a" /><rect x="277.32" y="55" width="42.89" height="10" fill="#3572A5" /><rect x="320.22" y="55" width="31.87" height="10" fill="#b07219" /><rect x="352.08" y="55" width="26.49" height="10" fill="#e34c26" /><rect x="378.57" y="55" width="24.36" height="10" fill="#563d7c" /><rect x="402.93" y="55" width="14.36" height="10" fill="#00ADD8" /><rect x="417.30" y="55" width="7.70" height="10" fill="#41b883" /></g>
   
     <circle cx="30" cy="88" r="5" fill="#3178c6" />
     <text x="41" y="92" class="lang">JavaScript (50.0%)</text>
@@ -19,7 +19,7 @@
     <text x="41" y="120" class="lang">TypeScript (10.7%)</text>
     
     <circle cx="235" cy="116" r="5" fill="#b07219" />
-    <text x="246" y="120" class="lang">Dart (7.9%)</text>
+    <text x="246" y="120" class="lang">Dart (8.0%)</text>
     
     <circle cx="30" cy="144" r="5" fill="#e34c26" />
     <text x="41" y="148" class="lang">CSS (6.6%)</text>
