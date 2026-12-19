@@ -7,25 +7,25 @@
   <rect x="0.5" y="0.5" width="449" height="209" class="card" />
   <text x="25" y="34" class="title">Top Languages (All Repositories)</text>
   <clipPath id="bar-clip"><rect x="25" y="55" width="400" height="10" rx="5" /></clipPath>
-  <g clip-path="url(#bar-clip)"><rect x="25.00" y="55" width="199.83" height="10" fill="#3178c6" /><rect x="224.83" y="55" width="52.50" height="10" fill="#f1e05a" /><rect x="277.32" y="55" width="42.89" height="10" fill="#3572A5" /><rect x="320.22" y="55" width="31.87" height="10" fill="#b07219" /><rect x="352.08" y="55" width="26.49" height="10" fill="#e34c26" /><rect x="378.57" y="55" width="24.36" height="10" fill="#563d7c" /><rect x="402.93" y="55" width="14.36" height="10" fill="#00ADD8" /><rect x="417.30" y="55" width="7.70" height="10" fill="#41b883" /></g>
+  <g clip-path="url(#bar-clip)"><rect x="25.00" y="55" width="198.25" height="10" fill="#3178c6" /><rect x="223.25" y="55" width="52.08" height="10" fill="#f1e05a" /><rect x="275.33" y="55" width="43.59" height="10" fill="#3572A5" /><rect x="318.92" y="55" width="33.72" height="10" fill="#b07219" /><rect x="352.64" y="55" width="26.28" height="10" fill="#e34c26" /><rect x="378.92" y="55" width="24.17" height="10" fill="#563d7c" /><rect x="403.09" y="55" width="14.27" height="10" fill="#00ADD8" /><rect x="417.36" y="55" width="7.64" height="10" fill="#41b883" /></g>
   
     <circle cx="30" cy="88" r="5" fill="#3178c6" />
-    <text x="41" y="92" class="lang">JavaScript (50.0%)</text>
+    <text x="41" y="92" class="lang">JavaScript (49.6%)</text>
     
     <circle cx="235" cy="88" r="5" fill="#f1e05a" />
-    <text x="246" y="92" class="lang">PHP (13.1%)</text>
+    <text x="246" y="92" class="lang">PHP (13.0%)</text>
     
     <circle cx="30" cy="116" r="5" fill="#3572A5" />
-    <text x="41" y="120" class="lang">TypeScript (10.7%)</text>
+    <text x="41" y="120" class="lang">TypeScript (10.9%)</text>
     
     <circle cx="235" cy="116" r="5" fill="#b07219" />
-    <text x="246" y="120" class="lang">Dart (8.0%)</text>
+    <text x="246" y="120" class="lang">Dart (8.4%)</text>
     
     <circle cx="30" cy="144" r="5" fill="#e34c26" />
     <text x="41" y="148" class="lang">CSS (6.6%)</text>
     
     <circle cx="235" cy="144" r="5" fill="#563d7c" />
-    <text x="246" y="148" class="lang">Kotlin (6.1%)</text>
+    <text x="246" y="148" class="lang">Kotlin (6.0%)</text>
     
     <circle cx="30" cy="172" r="5" fill="#00ADD8" />
     <text x="41" y="176" class="lang">Java (3.6%)</text>
